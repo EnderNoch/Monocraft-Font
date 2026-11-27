@@ -17,8 +17,10 @@ Polish; the screenshots above are taken in the game, pixel for pixel.
 ## Install
 
 1. Get the pack from [Modrinth](https://modrinth.com/resourcepack/monocraft-font): in the Modrinth
-   App search for **Monocraft Font** and click **Install**, or download the `.zip` and put it,
-   still zipped, in the profile's `resourcepacks` folder.
+   App search for **Monocraft Font** and click **Install**, or download
+   the `.zip` from Modrinth or from
+   [Releases](https://github.com/EnderNoch/Monocraft-Font/releases/latest) and put it, still
+   zipped, in the profile's `resourcepacks` folder.
 2. In the game: **Options → Resource Packs**, move **Monocraft Font** to the right-hand list and
    click **Done**.
 
@@ -68,7 +70,8 @@ o stałej szerokości znaków w stylu Minecrafta. Leży dokładnie na tej samej 
 zwykła czcionka gry, więc tekst jest ostry przy każdej skali interfejsu.
 
 Instalacja: pobierz paczkę z [Modrinth](https://modrinth.com/resourcepack/monocraft-font)
-(w Modrinth App wyszukaj **Monocraft Font** i kliknij **Install** albo wrzuć pobrany `.zip`, bez
+(w Modrinth App wyszukaj **Monocraft Font** i kliknij **Install** albo wrzuć `.zip` pobrany
+z Modrinth albo z [Releases](https://github.com/EnderNoch/Monocraft-Font/releases/latest), bez
 rozpakowywania, do folderu `resourcepacks`), a potem w grze **Opcje → Paczki zasobów**, przenieś
 **Monocraft Font** na prawą listę i kliknij **Gotowe**.
 
