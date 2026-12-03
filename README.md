@@ -5,7 +5,7 @@ names — in [Monocraft](https://github.com/IdreesInc/Monocraft), a monospaced f
 style of the Minecraft UI typeface. It sits on exactly the same pixel grid as the vanilla font,
 so text stays sharp at every GUI scale.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 <p><img src="icon.png" width="160" alt="Monocraft Font icon"></p>
 
