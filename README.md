@@ -64,6 +64,8 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
+*[In English above.](#user-content-monocraft-font)*
+
 Paczka zasobów do Minecrafta 26.3, która rysuje cały tekst w grze (menu, czat, tabliczki, nazwy
 przedmiotów) czcionką [Monocraft](https://github.com/IdreesInc/Monocraft), czyli czcionką o stałej
 szerokości znaków zrobioną w stylu czcionki interfejsu Minecrafta. Leży dokładnie na tej samej
