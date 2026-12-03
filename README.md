@@ -64,30 +64,61 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
-Paczka zasobów do Minecrafta 26.3, która rysuje cały tekst w grze — menu, czat, tabliczki, nazwy
-przedmiotów — czcionką [Monocraft](https://github.com/IdreesInc/Monocraft), czyli czcionką
-o stałej szerokości znaków w stylu Minecrafta. Leży dokładnie na tej samej siatce pikseli co
-zwykła czcionka gry, więc tekst jest ostry przy każdej skali interfejsu.
+Paczka zasobów do Minecrafta 26.3, która rysuje cały tekst w grze (menu, czat, tabliczki, nazwy
+przedmiotów) czcionką [Monocraft](https://github.com/IdreesInc/Monocraft), czyli czcionką o stałej
+szerokości znaków zrobioną w stylu czcionki interfejsu Minecrafta. Leży dokładnie na tej samej
+siatce pikseli co zwykła czcionka gry, więc tekst jest ostry przy każdej skali interfejsu.
 
-Instalacja: pobierz paczkę z [Modrinth](https://modrinth.com/resourcepack/monocraft-font)
-(w Modrinth App wyszukaj **Monocraft Font** i kliknij **Install** albo wrzuć `.zip` pobrany
-z Modrinth albo z [Releases](https://github.com/EnderNoch/Monocraft-Font/releases/latest), bez
-rozpakowywania, do folderu `resourcepacks`), a potem w grze **Opcje → Paczki zasobów**, przenieś
-**Monocraft Font** na prawą listę i kliknij **Gotowe**.
+<p><img src="icon.png" width="160" alt="Ikona Monocraft Font"></p>
 
-- **Każdy piksel trafia w pełny piksel ekranu** — Monocraft wyśrodkowuje kilka wąskich liter
-  (f, i, k, l, t i ich wersje z akcentami) o pół piksela poza siatką; paczka przesuwa te 30 znaków
-  o pół piksela w prawo.
-- **Długie napisy są trochę szersze** — każda litera ma tę samą szerokość, więc kilka długich
-  przycisków przewija tekst, tak jak w vanilli, gdy się nie mieści.
-- **Polskie znaki i większość języków** są narysowane Monocraftem; czego brakuje, rysuje zwykła
-  czcionka gry.
-- **Reszta zostaje jak w vanilli** — opcja Wymuś czcionkę Unicode oraz czcionki stołu do zaklinania
+![Ekran główny vanilli obok tego samego ekranu z Monocraft Font](screenshots/title-comparison.png)
+
+Sprawdzona na MacBooku Air M1 z Minecraftem 26.3, październik 2026, przy skali interfejsu 3, po
+angielsku i po polsku; zrzuty wyżej są zrobione w grze, co do piksela.
+
+### Instalacja
+
+1. Pobierz paczkę z [Modrinth](https://modrinth.com/resourcepack/monocraft-font): w Modrinth App
+   wyszukaj **Monocraft Font** i kliknij **Install** albo pobierz plik `.zip` z Modrinth lub z
+   [Releases](https://github.com/EnderNoch/Monocraft-Font/releases/latest) i wrzuć go, bez
+   rozpakowywania, do folderu `resourcepacks` profilu.
+2. W grze: **Opcje → Paczki zasobów**, przenieś **Monocraft Font** na prawą listę i kliknij
+   **Gotowe**.
+
+### Dobrze wiedzieć
+
+- **Każdy piksel trafia w pełny piksel ekranu.** Monocraft wyśrodkowuje kilka wąskich liter (f, i,
+  k, l, t i ich wersje z akcentami) o pół piksela poza siatką, co Minecraft narysowałby jako
+  nierówne kreski; ta paczka przesuwa te 30 znaków o pół piksela w prawo.
+- **Długie napisy wychodzą trochę szersze.** Monocraft ma stałą szerokość znaków, więc każda
+  litera zajmuje tyle samo miejsca; kilka długich napisów na przyciskach się przewija, tak samo jak
+  w vanilli, gdy się nie mieszczą.
+- **Większość języków jest obsłużona.** Alfabet łaciński z akcentami (polski, niemiecki, francuski
+  i inne), cyrylica, greka i więcej; czego Monocraft nie ma, rysuje zwykła czcionka gry.
+- **Reszta zostaje jak w vanilli.** Opcja Wymuś czcionkę Unicode oraz czcionki stołu do zaklinania
   i illagerów są nietknięte.
-- **Inne paczki zmieniające czcionkę** wygrywają tylko, gdy są wyżej na liście — ustaw Monocraft
-  Font na samej górze.
+- **Inne paczki, które zmieniają czcionkę**, wygrywają tylko wtedy, gdy są nad Monocraft Font na
+  liście; dla pewności ustaw ją na samej górze.
 
-Monocraft stworzył Idrees Hassan, licencja SIL Open Font License 1.1; kopia w paczce ma 30 znaków
-przesuniętych o pół piksela i nic poza tym. Paczka nie jest powiązana z projektem Monocraft.
-Reszta repozytorium na licencji MIT. To nie jest oficjalny produkt Minecraft; nie jest
-zatwierdzony przez Mojang ani Microsoft ani z nimi powiązany.
+### Budowanie
+
+```
+./publish.sh build
+```
+
+Plik zip ląduje w `dist/`. `./publish.sh` bez `build` wysyła go też na Modrinth jako wersję z
+pliku `VERSION` (najpierw ustaw `CHANGELOG="co się zmieniło"`); token jest czytany z
+`MODRINTH_TOKEN`, a jeśli go nie ma, z `~/.config/modrinth/token`.
+
+### Autorzy i licencja
+
+Monocraft stworzył Idrees Hassan na licencji SIL Open Font License 1.1; jej treść jest w
+[pack/LICENSE-Monocraft.txt](pack/LICENSE-Monocraft.txt). Kopia w tej paczce jest zmieniona: 30
+znaków jest przesuniętych o pół piksela w prawo na siatkę pikseli, a tabele hintingu TrueType są
+usunięte; nic poza tym się nie zmieniło, a zmieniona czcionka zostaje na tej samej licencji. Ta
+paczka nie jest powiązana z projektem Monocraft.
+
+Reszta tego repozytorium jest na licencji MIT, zobacz [LICENSE](LICENSE).
+
+To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z
+nimi powiązany.
