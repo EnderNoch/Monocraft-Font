@@ -1,0 +1,8 @@
+{
+	"connect.transferring": "新しいサーバーに転送中…",
+	"mco.configure.world.opening": "Realmを開いています…",
+	"mco.configure.world.players.inviting": "プレイヤーを招待中…",
+	"mco.create.world.reset.title": "ワールドを生成中…",
+	"mco.create.world.wait": "Realmを作成しています…",
+	"mco.reset.world.resetting.screen.title": "ワールドをリセットしています…"
+}

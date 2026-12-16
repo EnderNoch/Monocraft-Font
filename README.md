@@ -1,6 +1,6 @@
 # Monocraft Font
 
-A resource pack for Minecraft 26.3 that draws all of the game's text — menus, chat, signs, item
+A resource pack for Minecraft 26.4 that draws all of the game's text — menus, chat, signs, item
 names — in [Monocraft](https://github.com/IdreesInc/Monocraft), a monospaced font made in the
 style of the Minecraft UI typeface. It sits on exactly the same pixel grid as the vanilla font,
 so text stays sharp at every GUI scale.
@@ -29,6 +29,9 @@ Polish; the screenshots above are taken in the game, pixel for pixel.
 - **Every pixel lands on a whole screen pixel.** Monocraft centres a few narrow letters (f, i, k,
   l, t and their accented forms) half a pixel off the grid, which Minecraft would draw as uneven
   stems; this pack moves those 30 glyphs half a pixel to the right.
+- **"..." becomes "…" in every language.** Monocraft gives each dot a full letter's width, so
+  three dots come out wide and gappy; the pack swaps them for the single "…" character in the
+  game's own text (Polish already uses it). Text from mods is not changed.
 - **Long labels come out a little wider.** Monocraft is monospaced, so every letter takes the same
   width; a few long button labels scroll, the same way they do in vanilla when they don't fit.
 - **Most languages are covered.** Latin with accents (Polish, German, French and more), Cyrillic,
@@ -44,9 +47,11 @@ Polish; the screenshots above are taken in the game, pixel for pixel.
 ./publish.sh build
 ```
 
-The zip ends up in `dist/`. `./publish.sh` without `build` also uploads it to Modrinth as the
-version in `VERSION` (set `CHANGELOG="what changed"` first); the token is read from
-`MODRINTH_TOKEN`, or else from `~/.config/modrinth/token`.
+The zip ends up in `dist/`. After a Minecraft update, run `tools/make_lang.py` first: it rewrites
+the "…" strings in `pack/assets/minecraft/lang/` from the game's own language files.
+`./publish.sh` without `build` also uploads it to Modrinth as the version in `VERSION` (set
+`CHANGELOG="what changed"` first); the token is read from `MODRINTH_TOKEN`, or else from
+`~/.config/modrinth/token`.
 
 ## Credits and license
 
@@ -66,7 +71,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 *[In English above.](#user-content-monocraft-font)*
 
-Paczka zasobów do Minecrafta 26.3, która rysuje cały tekst w grze (menu, czat, tabliczki, nazwy
+Paczka zasobów do Minecrafta 26.4, która rysuje cały tekst w grze (menu, czat, tabliczki, nazwy
 przedmiotów) czcionką [Monocraft](https://github.com/IdreesInc/Monocraft), czyli czcionką o stałej
 szerokości znaków zrobioną w stylu czcionki interfejsu Minecrafta. Leży dokładnie na tej samej
 siatce pikseli co zwykła czcionka gry, więc tekst jest ostry przy każdej skali interfejsu.
@@ -92,6 +97,9 @@ angielsku i po polsku; zrzuty wyżej są zrobione w grze, co do piksela.
 - **Każdy piksel trafia w pełny piksel ekranu.** Monocraft wyśrodkowuje kilka wąskich liter (f, i,
   k, l, t i ich wersje z akcentami) o pół piksela poza siatką, co Minecraft narysowałby jako
   nierówne kreski; ta paczka przesuwa te 30 znaków o pół piksela w prawo.
+- **„...” zmienia się w „…” w każdym języku.** Monocraft daje każdej kropce pełną szerokość litery,
+  więc trzy kropki wychodzą szerokie i rozstrzelone; paczka zamienia je na jeden znak „…” w
+  tekstach samej gry (polski już go używa). Tekstów z modów nie zmienia.
 - **Długie napisy wychodzą trochę szersze.** Monocraft ma stałą szerokość znaków, więc każda
   litera zajmuje tyle samo miejsca; kilka długich napisów na przyciskach się przewija, tak samo jak
   w vanilli, gdy się nie mieszczą.
@@ -108,9 +116,11 @@ angielsku i po polsku; zrzuty wyżej są zrobione w grze, co do piksela.
 ./publish.sh build
 ```
 
-Plik zip ląduje w `dist/`. `./publish.sh` bez `build` wysyła go też na Modrinth jako wersję z
-pliku `VERSION` (najpierw ustaw `CHANGELOG="co się zmieniło"`); token jest czytany z
-`MODRINTH_TOKEN`, a jeśli go nie ma, z `~/.config/modrinth/token`.
+Plik zip ląduje w `dist/`. Po aktualizacji Minecrafta najpierw uruchom `tools/make_lang.py`:
+odtwarza napisy z „…” w `pack/assets/minecraft/lang/` z plików językowych samej gry.
+`./publish.sh` bez `build` wysyła go też na Modrinth jako wersję z pliku `VERSION` (najpierw ustaw
+`CHANGELOG="co się zmieniło"`); token jest czytany z `MODRINTH_TOKEN`, a jeśli go nie ma, z
+`~/.config/modrinth/token`.
 
 ### Autorzy i licencja
 

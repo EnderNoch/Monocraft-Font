@@ -6,7 +6,7 @@ set -euo pipefail
 cd "${0:A:h}"
 
 PROJECT=monocraft-font
-GAME_VERSION=26.3
+GAME_VERSION=26.4
 VERSION=$(<VERSION)
 ZIP="dist/Monocraft-Font-$VERSION.zip"
 

@@ -1,0 +1,17 @@
+{
+	"advancements.adventure.voluntary_exile.description": "Zabij kapitána nájezdníků.\nMožná bude lepší se teď nějakou dobu zdržovat dál od vesnic…",
+	"commands.test.run.running": "Počet běžících testů: %s…",
+	"controls.keybinds": "Klávesové zkratky…",
+	"createWorld.preparing": "Příprava na vytvoření světa…",
+	"dataPack.validation.working": "Ověřování vybraných datových balíčků…",
+	"gui.player_interactions.search": "Hledat…",
+	"gui.recipebook.search_hint": "Hledat…",
+	"gui.socialInteractions.search_hint": "Hledat…",
+	"mco.configure.world.players.inviting": "Pozvánka se odesílá…",
+	"mco.connect.authorizing": "Přihlašování…",
+	"multiplayer.downloadingStats": "Získávání statistik…",
+	"options.mouse_settings": "Nastavení myši…",
+	"options.online": "Síť…",
+	"options.telemetry": "Telemetrie…",
+	"selectWorld.data_read": "Načítání dat světa…"
+}

@@ -1,0 +1,19 @@
+{
+	"connect.joining": "Wrâld betrêdzje…",
+	"createWorld.customize.buffet.search": "Sykje…",
+	"createWorld.preparing": "Tariede op wrâldske skepping…",
+	"dataPack.validation.working": "Selektearre gegevenspakketten falidearje…",
+	"debug.options.search": "Sykje…",
+	"editGamerule.inGame.button": "Spulrigels bewurkje…",
+	"editGamerule.inGame.downloadingGamerules": "Spulrigels ophelje…",
+	"gui.game_rule.search": "Sykje…",
+	"gui.language.search": "Sykje…",
+	"gui.recipebook.search_hint": "Sykje…",
+	"gui.socialInteractions.search_hint": "Sykje…",
+	"mco.connect.connecting": "Ferbine mei de Realm…",
+	"mco.create.world.reset.title": "Wrâld meitsje…",
+	"mco.minigame.world.slot.screen.title": "Wrâld omsette…",
+	"mco.minigame.world.starting.screen.title": "Spultsje begjinne…",
+	"mco.reset.world.resetting.screen.title": "Wrâld wersette…",
+	"multiplayer.downloadingStats": "Statistiken ophelje…"
+}

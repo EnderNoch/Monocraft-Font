@@ -1,0 +1,20 @@
+{
+	"connect.p2p.establishing": "Se stabilește o conexiune…",
+	"editGamerule.inGame.button": "Modifică regulile jocului…",
+	"editGamerule.inGame.downloadingGamerules": "Recuperarea regulilor jocului…",
+	"gui.abuseReport.sending.title": "Trimitem reclamația ta…",
+	"gui.friends.button.loading": "Așteaptă…",
+	"gui.friends.loading_friends": "Se încarcă lista de prieteni…",
+	"gui.friends.loading_requests": "Se încarcă cererile de prietenie…",
+	"gui.friends.pending.search": "Caută…",
+	"gui.game_rule.search": "Caută…",
+	"gui.loading": "Așteaptă…",
+	"gui.player_interactions.search": "Caută…",
+	"gui.selectWorld.search": "Caută…",
+	"mco.create.world.reset.title": "Se creează lumea…",
+	"mco.reset.world.resetting.screen.title": "Se resetează lumea…",
+	"options.online.xboxSettings": "Setările profilului Xbox…",
+	"options.worldOptions.button": "Opțiunile lumii…",
+	"restrictions_screen.button": "Restricții…",
+	"upgradeWorld.info.scanning": "Scanând fișierele…"
+}
